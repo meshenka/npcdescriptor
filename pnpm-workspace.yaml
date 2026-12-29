@@ -1,3 +1,6 @@
+allowBuilds:
+  '@parcel/watcher': set this to true or false
+  unrs-resolver: set this to true or false
 # No packages in this workspace, just a root project.
 # This file is used to configure pnpm behavior.
 allowedBuiltDependencies:
